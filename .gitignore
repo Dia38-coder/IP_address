@@ -1,12 +1,3 @@
-# Python / VSCode
 __pycache__/
 *.pyc
-*.pyo
-.env
-venv/
 .vscode/
-# logs and data
-*.log
-*.sqlite3
-# OS
-.DS_Store
